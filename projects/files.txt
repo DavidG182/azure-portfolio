@@ -1,0 +1,5 @@
+total 5
+-rw-r--r-- 1 David 197121  0 Nov  7 15:23 files.txt
+-rw-r--r-- 1 David 197121 10 Nov  7 15:23 log.txt
+drwxr-xr-x 1 David 197121  0 Nov  7 13:55 p01-static-cdn/
+drwxr-xr-x 1 David 197121  0 Nov  7 14:56 p01-staticweb/
